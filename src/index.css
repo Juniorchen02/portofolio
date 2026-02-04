@@ -1,10 +1,32 @@
+/* 2. Load Tailwind */
 @import "tailwindcss";
 
-/* 4. Style Global Dasar (Opsional tapi disarankan) */
+/* 3. Konfigurasi Theme Custom */
+@theme {
+  /* Override Font Default */
+  --font-sans: "Poppins", sans-serif;
+
+  /* --- DEFINISI WARNA GLOBAL --- */
+  
+  /* Primary: Warna identitas utama (contoh: Biru Royal Modern) */
+  --color-primary: #2563EB;      /* Blue 600 */
+  --color-primary-hover: #1D4ED8; /* Blue 700 (untuk efek hover) */
+  
+  /* Secondary: Warna pendukung (contoh: Ungu/Indigo halus) */
+  --color-secondary: #4F46E5;    /* Indigo 600 */
+  
+  /* Neutral: Untuk teks & background */
+  --color-dark: #0F172A;         /* Slate 900 (Teks Utama) */
+  --color-muted: #64748B;        /* Slate 500 (Teks Penjelasan) */
+  --color-light: #F8FAFC;        /* Slate 50 (Background) */
+  
+  /* Accent: Untuk highlight kecil atau notifikasi */
+  --color-accent: #F59E0B;       /* Amber 500 */
+}
+
+/* 4. Style Global */
 body {
-  font-family: 'Poppins';
-  background-color: #f8fafc;
-  /* bg-slate-50 */
-  color: #0f172a;
-  /* text-slate-900 */
+  font-family: var(--font-sans);
+  background-color: var(--color-light);
+  color: var(--color-dark);
 }

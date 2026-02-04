@@ -1,3 +1,6 @@
+/* 1. Import Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
 /* 2. Load Tailwind */
 @import "tailwindcss";
 
@@ -7,21 +10,13 @@
   --font-sans: "Poppins", sans-serif;
 
   /* --- DEFINISI WARNA GLOBAL --- */
-  
-  /* Primary: Warna identitas utama (contoh: Biru Royal Modern) */
-  --color-primary: #2563EB;      /* Blue 600 */
-  --color-primary-hover: #1D4ED8; /* Blue 700 (untuk efek hover) */
-  
-  /* Secondary: Warna pendukung (contoh: Ungu/Indigo halus) */
-  --color-secondary: #4F46E5;    /* Indigo 600 */
-  
-  /* Neutral: Untuk teks & background */
-  --color-dark: #0F172A;         /* Slate 900 (Teks Utama) */
-  --color-muted: #64748B;        /* Slate 500 (Teks Penjelasan) */
-  --color-light: #F8FAFC;        /* Slate 50 (Background) */
-  
-  /* Accent: Untuk highlight kecil atau notifikasi */
-  --color-accent: #F59E0B;       /* Amber 500 */
+  --color-primary: #2563EB;      
+  --color-primary-hover: #1D4ED8; 
+  --color-secondary: #4F46E5;    
+  --color-dark: #0F172A;         
+  --color-muted: #64748B;        
+  --color-light: #F8FAFC;        
+  --color-accent: #F59E0B;       
 }
 
 /* 4. Style Global */
@@ -31,31 +26,49 @@ body {
   color: var(--color-dark);
 }
 
-/* ... kode sebelumnya ... */
-
-/* BACKGROUND PATTERN UTILITY */
+/* 5. Utility & Animasi Custom (INI YANG SEBELUMNYA KURANG) */
 @layer utilities {
+  /* Pattern Background */
   .bg-grid-pattern {
-    background-size: 40px 40px;
-    background-image: linear-gradient(to right, rgba(0, 0, 0, 0.05) 1px, transparent 1px),
-                      linear-gradient(to bottom, rgba(0, 0, 0, 0.05) 1px, transparent 1px);
-    mask-image: linear-gradient(to bottom, black 60%, transparent 100%);
+    background-size: 50px 50px;
+    background-image: linear-gradient(to right, rgba(0, 0, 0, 0.03) 1px, transparent 1px),
+                      linear-gradient(to bottom, rgba(0, 0, 0, 0.03) 1px, transparent 1px);
+    mask-image: linear-gradient(to bottom, black 40%, transparent 100%);
   }
   
-  /* Efek Cahaya */
-  .glow-blob {
-    position: absolute;
-    width: 600px;
-    height: 600px;
-    background: radial-gradient(circle, var(--color-primary) 0%, rgba(255,255,255,0) 70%);
-    opacity: 0.15;
-    filter: blur(80px);
-    z-index: -1;
-    border-radius: 50%;
+  /* Helper Delay Animasi */
+  .animation-delay-2000 {
+    animation-delay: 2s;
+  }
+  .animation-delay-4000 {
+    animation-delay: 4s;
   }
 }
 
-/* Tambahkan di paling bawah file index.css */
+/* 6. Keyframes (Instruksi Gerakan) */
+
+/* Animasi Blob Bergerak */
+@keyframes blob {
+  0% {
+    transform: translate(0px, 0px) scale(1);
+  }
+  33% {
+    transform: translate(30px, -50px) scale(1.1);
+  }
+  66% {
+    transform: translate(-20px, 20px) scale(0.9);
+  }
+  100% {
+    transform: translate(0px, 0px) scale(1);
+  }
+}
+
+/* Class penghubung animasi */
+.animate-blob {
+  animation: blob 7s infinite;
+}
+
+/* Animasi Fade In Up (Untuk Badge & Teks) */
 @keyframes fadeInUp {
   from { opacity: 0; transform: translateY(20px); }
   to { opacity: 1; transform: translateY(0); }

@@ -8,7 +8,7 @@ const projects = [
     title: "E-Commerce Platform",
     description:
       "Platform e-commerce full-stack dengan fitur keranjang belanja, pembayaran, dan dashboard admin. Dibangun dengan fokus pada performa dan user experience.",
-    image: "/projects/ecommerce.jpg",
+    image: "/assets/ecommerce.jpg",
     tags: ["Next.js", "TypeScript", "Prisma", "Stripe"],
     liveUrl: "https://example.com",
     githubUrl: "https://github.com",
@@ -70,7 +70,7 @@ export function ProjectsSection() {
             </div>
             <div className="sm:col-span-6">
               <h4 className="font-medium text-foreground leading-snug">
-                <Link
+                <a
                   href={project.liveUrl}
                   className="group/link inline-flex items-center gap-1 hover:text-primary transition-colors"
                   target="_blank"
@@ -78,13 +78,13 @@ export function ProjectsSection() {
                 >
                   {project.title}
                   <ExternalLink className="w-3 h-3 opacity-0 group-hover/link:opacity-100 transition-opacity" />
-                </Link>
+                </a>
               </h4>
               <p className="mt-2 text-sm text-muted-foreground leading-relaxed">
                 {project.description}
               </p>
               <div className="mt-4 flex items-center gap-4">
-                <Link
+                <a
                   href={project.githubUrl}
                   className="inline-flex items-center gap-1 text-xs text-muted-foreground hover:text-foreground transition-colors"
                   target="_blank"
@@ -93,7 +93,7 @@ export function ProjectsSection() {
                   <Github className="w-4 h-4" />
                   <Star className="w-3 h-3 fill-current" />
                   <span>{project.stars}</span>
-                </Link>
+                </a>
               </div>
               <ul className="mt-4 flex flex-wrap gap-2">
                 {project.tags.map((tag) => (
@@ -111,7 +111,7 @@ export function ProjectsSection() {
       </div>
 
       <div className="mt-12">
-        <Link
+        <a
           href="https://github.com"
           className="group inline-flex items-center gap-2 text-foreground font-medium hover:text-primary transition-colors"
           target="_blank"
@@ -119,7 +119,7 @@ export function ProjectsSection() {
         >
           Lihat Semua Proyek di GitHub
           <ExternalLink className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
-        </Link>
+        </a>
       </div>
     </section>
   );

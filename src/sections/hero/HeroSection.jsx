@@ -24,7 +24,7 @@ export function HeroSection() {
       <aside className="lg:fixed lg:top-0 lg:left-0 lg:h-screen lg:w-1/2 flex flex-col justify-between p-8 lg:p-16">
         <div>
           <h1 className="text-4xl lg:text-5xl font-bold text-foreground tracking-tight">
-            Ahmad Pratama
+            Junior Chandra Tannoto
           </h1>
           <h2 className="text-lg lg:text-xl font-medium text-primary mt-2">
             Full Stack Developer
@@ -38,7 +38,7 @@ export function HeroSection() {
             <ul className="space-y-4">
               {navItems.map((item) => (
                 <li key={item.label}>
-                  <Link
+                  <a
                     href={item.href}
                     className="group flex items-center text-muted-foreground hover:text-foreground transition-colors"
                   >
@@ -46,7 +46,7 @@ export function HeroSection() {
                     <span className="text-xs uppercase tracking-widest font-medium">
                       {item.label}
                     </span>
-                  </Link>
+                  </a>
                 </li>
               ))}
             </ul>
@@ -56,7 +56,7 @@ export function HeroSection() {
         {/* Social Links */}
         <div className="flex items-center gap-5 mt-8 lg:mt-0">
           {socialLinks.map((social) => (
-            <Link
+            <a
               key={social.label}
               href={social.href}
               className="text-muted-foreground hover:text-foreground transition-colors"
@@ -65,7 +65,7 @@ export function HeroSection() {
               rel="noopener noreferrer"
             >
               <social.icon className="w-5 h-5" />
-            </Link>
+            </a>
           ))}
         </div>
       </aside>

@@ -56,7 +56,7 @@ export function ExperienceSection() {
             </header>
             <div className="sm:col-span-6">
               <h4 className="font-medium text-foreground leading-snug">
-                <Link
+                <a
                   href={exp.companyUrl}
                   className="group/link inline-flex items-center gap-1 hover:text-primary transition-colors"
                   target="_blank"
@@ -64,7 +64,7 @@ export function ExperienceSection() {
                 >
                   {exp.title} · {exp.company}
                   <ExternalLink className="w-3 h-3 opacity-0 group-hover/link:opacity-100 transition-opacity" />
-                </Link>
+                </a>
               </h4>
               <p className="mt-2 text-sm text-muted-foreground leading-relaxed">
                 {exp.description}
@@ -85,13 +85,13 @@ export function ExperienceSection() {
       </div>
 
       <div className="mt-12">
-        <Link
+        <a
           href="/resume.pdf"
           className="group inline-flex items-center gap-2 text-foreground font-medium hover:text-primary transition-colors"
         >
           Lihat Resume Lengkap
           <ExternalLink className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
-        </Link>
+        </a>
       </div>
     </section>
   );

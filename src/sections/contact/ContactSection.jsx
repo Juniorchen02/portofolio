@@ -14,12 +14,12 @@ export function ContactSection() {
           Jika Anda ingin mendiskusikan proyek atau hanya ingin say hi,
           saya selalu terbuka untuk berbicara. Inbox saya selalu terbuka!
         </p>
-        <Link
+        <a
           href="mailto:hello@example.com"
           className="inline-flex mt-8 px-6 py-3 rounded-lg bg-primary text-primary-foreground font-medium hover:opacity-90 transition-opacity"
         >
           Hubungi Saya
-        </Link>
+        </a>
       </div>
     </section>
   );

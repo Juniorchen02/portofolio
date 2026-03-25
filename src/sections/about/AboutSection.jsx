@@ -6,36 +6,19 @@ export function AboutSection() {
       </h3>
       <div className="space-y-4 text-muted-foreground leading-relaxed">
         <p>
-          Saya adalah seorang developer yang passionate dalam membangun{" "}
-          <span className="text-foreground font-medium">user interface yang accessible dan pixel-perfect</span>{" "}
-          yang menggabungkan desain yang thoughtful dengan engineering yang solid.
-          Karya favorit saya berada di persimpangan antara desain dan development,
-          menciptakan pengalaman yang tidak hanya terlihat bagus tetapi juga
-          dibangun dengan performa dan usability yang optimal.
+          Saya adalah seorang <span className="text-foreground font-medium">Software Engineer dan Full-Stack Developer</span> yang bersemangat dalam membangun sistem enterprise dan aplikasi web modern yang scalable serta efisien. Karya favorit saya berada di persimpangan antara penyusunan <span className="text-foreground font-medium">arsitektur database yang solid</span> dan penciptaan antarmuka pengguna yang responsif, clean, dan minimalis untuk mengurangi cognitive load saat menangani data yang padat.
         </p>
         <p>
-          Saat ini, saya adalah{" "}
-          <span className="text-foreground font-medium">Full Stack Developer</span> di sebuah
-          startup teknologi, dengan fokus pada accessibility. Saya berkontribusi
-          dalam pembuatan dan maintenance komponen UI yang membangun frontend platform,
-          memastikan platform kami memenuhi standar web accessibility dan best practices
-          untuk memberikan user experience yang inklusif.
+          Saat ini, fokus utama saya adalah mengembangkan sistem <span className="text-foreground font-medium">Enterprise Resource Planning (ERP)</span> yang komprehensif. Saya membangun modul-modul kompleks—mulai dari manajemen inventaris, HR, hingga <span className="text-foreground font-medium">job costing</span>—menggunakan modern tech stack seperti <span className="text-foreground font-medium">React (Vite), Tailwind CSS, Zustand, dan Supabase</span>.
         </p>
         <p>
-          Di masa lalu, saya berkesempatan mengembangkan software di berbagai
-          setting — dari{" "}
-          <span className="text-foreground font-medium">digital agency</span> dan{" "}
-          <span className="text-foreground font-medium">corporate besar</span> hingga{" "}
-          <span className="text-foreground font-medium">startup</span> dan{" "}
-          <span className="text-foreground font-medium">studio produk digital kecil</span>.
-          Saya juga pernah merilis{" "}
-          <span className="text-foreground font-medium">video course komprehensif</span>{" "}
-          beberapa tahun lalu, membimbing learners membangun web app dengan
-          modern tech stack.
+          Pendekatan saya selalu berorientasi pada efisiensi alur kerja dan integrasi dunia digital dengan proses fisik. Hal ini saya wujudkan melalui penerapan algoritma <span className="text-foreground font-medium">Holt’s Double Exponential Smoothing</span> untuk forecasting inventaris, pengembangan ekosistem mobile dengan Flutter, hingga automasi bisnis melalui <span className="text-foreground font-medium">integrasi hardware dan teknologi OCR</span>.
         </p>
         <p>
-          Di waktu luang, saya biasanya sedang membaca, nonton film,
-          atau berkumpul bersama keluarga.
+          Di samping sisi engineering, saya memiliki ketertarikan kuat pada <span className="text-foreground font-medium">digital entrepreneurship</span> dan pemanfaatan AI coding assistants. Pengalaman bereksperimen dengan aset digital dan strategi konten melatih saya untuk berpikir sebagai <span className="text-foreground font-medium">problem solver</span> yang peka terhadap tren pasar dan tujuan bisnis.
+        </p>
+        <p>
+          Di waktu luang, setelah seharian merancang arsitektur sistem, saya biasanya bermain game untuk <span className="text-foreground font-medium">decompress</span>, atau sekadar bersantai sambil menceritakan kisah fairytale yang menenangkan untuk orang terdekat.
         </p>
       </div>
     </section>

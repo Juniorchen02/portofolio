@@ -2,40 +2,49 @@ import { ExternalLink } from "lucide-react";
 
 const experiences = [
   {
-    period: "2023 — Sekarang",
-    title: "Senior Full Stack Developer",
-    company: "TechCorp Indonesia",
-    companyUrl: "https://example.com",
+    period: "2025 — PRESENT",
+    title: "Full Stack Developer (Lead Engineer)",
+    company: "RIKO Parts",
+    companyUrl: "https://www.rikoparts.co.id/",
     description:
-      "Membangun dan maintain komponen kritikal untuk frontend platform. Bekerja sama dengan tim cross-functional termasuk developer, designer, dan product manager untuk mengimplementasikan best practices dalam web accessibility.",
-    skills: ["TypeScript", "React", "Next.js", "Node.js", "PostgreSQL"],
+      "Held full responsibility for architecting and developing 'Desk ERP' from the ground up. Currently focused on building Job Costing modules and spearheading R&D for hardware integration (Zebra Printers & OCR) to automate inventory workflows and digitalize invoices, significantly boosting operational efficiency.",
+    skills: ["React (Vite)", "Supabase", "Zustand", "R&D", "Business Automation"],
   },
   {
-    period: "2021 — 2023",
+    period: "2025",
     title: "Full Stack Developer",
-    company: "Digital Agency",
-    companyUrl: "https://example.com",
+    company: "RIKO Parts (ERP Desktop-to-Web Migration)",
+    companyUrl: "https://www.rikoparts.co.id/",
     description:
-      "Mengembangkan berbagai website dan aplikasi web untuk klien dari berbagai industri. Fokus pada performa, SEO, dan user experience yang optimal.",
-    skills: ["JavaScript", "Vue.js", "Laravel", "MySQL", "TailwindCSS"],
+      "Led the strategic transition of the ERP infrastructure from an Electron-based desktop application to a modern Web platform, enhancing system accessibility and cross-device performance.",
+    skills: ["React (Vite)", "Electron", "Supabase", "PostgreSQL"],
   },
   {
-    period: "2019 — 2021",
-    title: "Frontend Developer",
-    company: "Startup XYZ",
-    companyUrl: "https://example.com",
+    period: "2025",
+    title: "Full Stack Developer",
+    company: "RIKO Parts (Employee Loan System)",
+    companyUrl: "https://oursaveloan.my.id/",
     description:
-      "Bertanggung jawab atas pengembangan UI/UX untuk aplikasi mobile-first. Berkolaborasi dengan tim backend untuk integrasi API dan optimisasi performa.",
-    skills: ["React", "Redux", "SCSS", "REST API", "Git"],
+      "Built an internal Employee Savings and Loan platform from scratch, providing a secure and scalable digital solution for the company's internal financial management.",
+    skills: ["React (Vite)", "Supabase", "Clean UI", "Git"],
   },
   {
-    period: "2017 — 2019",
-    title: "Junior Web Developer",
-    company: "Software House",
-    companyUrl: "https://example.com",
+    period: "2024 — 2025",
+    title: "Mobile App Developer",
+    company: "RIKO Parts (Mobile Ecosystem)",
+    companyUrl: "https://play.google.com/store/apps/details?id=com.rikoparts.android",
     description:
-      "Memulai karir sebagai web developer, belajar fundamental web development dan best practices. Terlibat dalam berbagai proyek website company profile dan e-commerce.",
-    skills: ["HTML", "CSS", "JavaScript", "PHP", "WordPress"],
+      "Developed a mobile product catalog integrated with a real-time database. Executed a backend migration from Firebase to Supabase to achieve more efficient image synchronization and optimized cloud storage management.",
+    skills: ["Flutter", "Dart", "Supabase", "Firebase", "State Management"],
+  },
+  {
+    period: "2024",
+    title: "Full Stack Developer",
+    company: "RIKO Parts (Product Gallery Web)",
+    companyUrl: "https://www.rikoparts.co.id/",
+    description:
+      "Developed a high-performance product gallery web portal to empower field teams and customers with real-time access to product data.",
+    skills: ["React", "Firebase", "CSS", "Cloud Storage"],
   },
 ];
 
@@ -49,7 +58,7 @@ export function ExperienceSection() {
         {experiences.map((exp, index) => (
           <div
             key={index}
-            className="group relative grid gap-4 pb-1 transition-all sm:grid-cols-8 sm:gap-8 md:gap-4 lg:hover:!opacity-100 lg:group-hover/list:opacity-50"
+            className="group relative grid gap-4 pb-1 transition-all sm:grid-cols-8 sm:gap-8 md:gap-4 lg:hover:opacity-100! lg:group-hover/list:opacity-50"
           >
             <header className="sm:col-span-2 text-xs uppercase tracking-wide text-muted-foreground mt-1">
               {exp.period}
@@ -89,7 +98,7 @@ export function ExperienceSection() {
           href="/resume.pdf"
           className="group inline-flex items-center gap-2 text-foreground font-medium hover:text-primary transition-colors"
         >
-          Lihat Resume Lengkap
+          View Full Resume
           <ExternalLink className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
         </a>
       </div>

@@ -6,19 +6,19 @@ export function AboutSection() {
       </h3>
       <div className="space-y-4 text-muted-foreground leading-relaxed">
         <p>
-          Saya adalah seorang <span className="text-foreground font-medium">Software Engineer dan Full-Stack Developer</span> yang bersemangat dalam membangun sistem enterprise dan aplikasi web modern yang scalable serta efisien. Karya favorit saya berada di persimpangan antara penyusunan <span className="text-foreground font-medium">arsitektur database yang solid</span> dan penciptaan antarmuka pengguna yang responsif, clean, dan minimalis untuk mengurangi cognitive load saat menangani data yang padat.
+          I am a <span className="text-foreground font-medium">Software Engineer and Full-Stack Developer</span> passionate about building scalable and efficient modern web applications and enterprise systems. My favorite work lies at the intersection of <span className="text-foreground font-medium">solid database architecture</span> and creating responsive, clean, minimalist user interfaces designed to reduce cognitive load when handling dense data.
         </p>
         <p>
-          Saat ini, fokus utama saya adalah mengembangkan sistem <span className="text-foreground font-medium">Enterprise Resource Planning (ERP)</span> yang komprehensif. Saya membangun modul-modul kompleks—mulai dari manajemen inventaris, HR, hingga <span className="text-foreground font-medium">job costing</span>—menggunakan modern tech stack seperti <span className="text-foreground font-medium">React (Vite), Tailwind CSS, Zustand, dan Supabase</span>.
+          Currently, my primary focus is developing a comprehensive <span className="text-foreground font-medium">Enterprise Resource Planning (ERP)</span> system. I build complex modules—ranging from inventory management and HR to <span className="text-foreground font-medium">job costing</span>—using a modern tech stack including <span className="text-foreground font-medium">React (Vite), Tailwind CSS, Zustand, and Supabase</span>.
         </p>
         <p>
-          Pendekatan saya selalu berorientasi pada efisiensi alur kerja dan integrasi dunia digital dengan proses fisik. Hal ini saya wujudkan melalui penerapan algoritma <span className="text-foreground font-medium">Holt’s Double Exponential Smoothing</span> untuk forecasting inventaris, pengembangan ekosistem mobile dengan Flutter, hingga automasi bisnis melalui <span className="text-foreground font-medium">integrasi hardware dan teknologi OCR</span>.
+          My approach is always oriented toward workflow efficiency and integrating the digital world with physical processes. I manifest this through the implementation of <span className="text-foreground font-medium">Holt’s Double Exponential Smoothing</span> algorithms for inventory forecasting, developing mobile ecosystems with Flutter, and business automation through <span className="text-foreground font-medium">hardware integration and OCR technology</span>.
         </p>
         <p>
-          Di samping sisi engineering, saya memiliki ketertarikan kuat pada <span className="text-foreground font-medium">digital entrepreneurship</span> dan pemanfaatan AI coding assistants. Pengalaman bereksperimen dengan aset digital dan strategi konten melatih saya untuk berpikir sebagai <span className="text-foreground font-medium">problem solver</span> yang peka terhadap tren pasar dan tujuan bisnis.
+          Beyond engineering, I have a strong interest in <span className="text-foreground font-medium">digital entrepreneurship</span> and the utilization of AI coding assistants. My experience experimenting with digital assets and content strategies has trained me to think as a <span className="text-foreground font-medium">problem solver</span> who is sensitive to market trends and business objectives.
         </p>
         <p>
-          Di waktu luang, setelah seharian merancang arsitektur sistem, saya biasanya bermain game untuk <span className="text-foreground font-medium">decompress</span>, atau sekadar bersantai sambil menceritakan kisah fairytale yang menenangkan untuk orang terdekat.
+          In my free time, after a day of designing system architectures, I usually play games to <span className="text-foreground font-medium">decompress</span>, or simply unwind by sharing calming fairytales with those closest to me.
         </p>
       </div>
     </section>

@@ -1,48 +1,47 @@
 "use client";
 
-import { ExternalLink, Github, Star } from "lucide-react";
-import { Link } from "react-router-dom";
+import { ExternalLink } from "lucide-react";
 
 const projects = [
   {
-    title: "E-Commerce Platform",
+    title: "Desk ERP - Enterprise Resource Planning",
     description:
-      "Platform e-commerce full-stack dengan fitur keranjang belanja, pembayaran, dan dashboard admin. Dibangun dengan fokus pada performa dan user experience.",
-    image: "/assets/ecommerce.jpg",
-    tags: ["Next.js", "TypeScript", "Prisma", "Stripe"],
-    liveUrl: "https://example.com",
-    githubUrl: "https://github.com",
-    stars: 128,
+      "A comprehensive internal management system integrating HRIS, Inventory, and Sales modules. Features advanced Job Costing for project profitability analysis and a real-time analytical dashboard for business intelligence.",
+    image: "/assets/erp-preview.jpg", 
+    tags: ["React", "Supabase", "Zustand", "PostgreSQL"],
+    liveUrl: "#",
+    githubUrl: "#", 
+    category: "Internal Tool",
   },
   {
-    title: "Task Management App",
+    title: "Inventory Forecasting Engine",
     description:
-      "Aplikasi manajemen tugas real-time dengan fitur kolaborasi tim, drag-and-drop, dan notifikasi. Menggunakan WebSocket untuk update real-time.",
-    image: "/projects/taskapp.jpg",
-    tags: ["React", "Node.js", "Socket.io", "MongoDB"],
-    liveUrl: "https://example.com",
-    githubUrl: "https://github.com",
-    stars: 89,
+      "Implementation of Holt’s Double Exponential Smoothing algorithm to predict future stock requirements based on historical trends, optimizing working capital and mitigating overstock risks.",
+    image: "/assets/forecasting.jpg",
+    tags: ["Algorithm", "Data Analytics", "PostgreSQL Functions"],
+    liveUrl: "#",
+    githubUrl: "#",
+    category: "Mathematical Logic",
   },
   {
-    title: "AI Content Generator",
+    title: "RIKO Mobile Ecosystem",
     description:
-      "Tool generator konten berbasis AI untuk membantu content creator. Mengintegrasikan OpenAI API dengan antarmuka yang intuitif.",
-    image: "/projects/aigenerator.jpg",
-    tags: ["Next.js", "OpenAI", "TailwindCSS", "Vercel AI"],
-    liveUrl: "https://example.com",
-    githubUrl: "https://github.com",
-    stars: 256,
+      "A product catalog mobile application designed for field teams and customers. Supports real-time product image synchronization and offline access through seamless Supabase Storage integration.",
+    image: "/assets/mobile-app.jpg",
+    tags: ["Flutter", "Dart", "Supabase", "Mobile Development"],
+    liveUrl: "https://play.google.com/store/apps/details?id=com.rikoparts.android",
+    githubUrl: "#",
+    category: "Mobile App",
   },
   {
-    title: "Portfolio Template",
+    title: "Hardware & AI Automation (R&D)",
     description:
-      "Template portfolio modern dan customizable untuk developer dan designer. Fully responsive dengan dark mode support.",
-    image: "/projects/portfolio.jpg",
-    tags: ["React", "TailwindCSS", "Framer Motion"],
-    liveUrl: "https://example.com",
-    githubUrl: "https://github.com",
-    stars: 412,
+      "Business automation modules currently in development, featuring Zebra Printer integration for warehouse labeling and OCR technology for automated invoice digitalization.",
+    image: "/assets/automation.jpg",
+    tags: ["ZPL", "OCR", "Amazon Textract", "Automation"],
+    liveUrl: "#",
+    githubUrl: "#",
+    category: "Research & Development",
   },
 ];
 
@@ -56,15 +55,14 @@ export function ProjectsSection() {
         {projects.map((project, index) => (
           <div
             key={index}
-            className="group relative grid gap-4 pb-1 transition-all sm:grid-cols-8 sm:gap-8 md:gap-4 lg:hover:!opacity-100 lg:group-hover/list:opacity-50"
+            className="group relative grid gap-4 pb-1 transition-all sm:grid-cols-8 sm:gap-8 md:gap-4 lg:hover:opacity-100! lg:group-hover/list:opacity-50"
           >
             <div className="sm:col-span-2">
               <div className="relative aspect-video rounded-lg overflow-hidden border border-border bg-card">
-                <image
+                <img
                   src={project.image || "/placeholder.svg"}
                   alt={project.title}
-                  fill
-                  className="object-cover transition-transform group-hover:scale-105"
+                  className="object-cover w-full h-full transition-transform group-hover:scale-105"
                 />
               </div>
             </div>
@@ -84,16 +82,9 @@ export function ProjectsSection() {
                 {project.description}
               </p>
               <div className="mt-4 flex items-center gap-4">
-                <a
-                  href={project.githubUrl}
-                  className="inline-flex items-center gap-1 text-xs text-muted-foreground hover:text-foreground transition-colors"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <Github className="w-4 h-4" />
-                  <Star className="w-3 h-3 fill-current" />
-                  <span>{project.stars}</span>
-                </a>
+                <span className="text-[10px] font-bold px-2 py-1 bg-muted rounded text-muted-foreground uppercase tracking-widest border border-border/50">
+                  {project.category}
+                </span>
               </div>
               <ul className="mt-4 flex flex-wrap gap-2">
                 {project.tags.map((tag) => (
@@ -112,12 +103,12 @@ export function ProjectsSection() {
 
       <div className="mt-12">
         <a
-          href="https://github.com"
+          href="https://github.com/username"
           className="group inline-flex items-center gap-2 text-foreground font-medium hover:text-primary transition-colors"
           target="_blank"
           rel="noopener noreferrer"
         >
-          Lihat Semua Proyek di GitHub
+          View Full Project Archive
           <ExternalLink className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
         </a>
       </div>

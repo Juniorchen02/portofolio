@@ -1,20 +1,17 @@
 "use client";
 
-import { Github, Linkedin, Mail, Twitter } from "lucide-react";
-import { Link } from "react-router-dom";
+import { Github, Linkedin, Mail } from "lucide-react";
 
 const socialLinks = [
-  { icon: Github, href: "https://github.com", label: "GitHub" },
-  { icon: Linkedin, href: "https://linkedin.com", label: "LinkedIn" },
-  { icon: Twitter, href: "https://twitter.com", label: "Twitter" },
-  { icon: Mail, href: "mailto:hello@example.com", label: "Email" },
+  { icon: Github, href: "https://github.com/username", label: "GitHub" },
+  { icon: Linkedin, href: "https://linkedin.com/in/username", label: "LinkedIn" },
+  { icon: Mail, href: "mailto:your-email@example.com", label: "Email" },
 ];
 
 const navItems = [
   { label: "About", href: "#about" },
   { label: "Experience", href: "#experience" },
   { label: "Projects", href: "#projects" },
-  { label: "Contact", href: "#contact" },
 ];
 
 export function HeroSection() {
@@ -27,10 +24,11 @@ export function HeroSection() {
             Junior Chandra Tannoto
           </h1>
           <h2 className="text-lg lg:text-xl font-medium text-primary mt-2">
-            Full Stack Developer
+            Lead Software Engineer | Full-Stack Developer
           </h2>
           <p className="text-muted-foreground mt-4 max-w-sm leading-relaxed">
-            Saya membangun pengalaman digital yang accessible, pixel-perfect untuk web.
+            I architect and build scalable, <span className="text-foreground font-medium">enterprise-grade systems</span>, 
+            seamlessly integrating robust database architectures with efficient, high-performance user experiences.
           </p>
 
           {/* Navigation - Desktop only */}

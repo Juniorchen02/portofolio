@@ -22,7 +22,7 @@ export default function Home() {
   return (
     <div className="relative min-h-screen bg-background">
       {/* Subtle gradient background */}
-      <div className="pointer-events-none fixed inset-0 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-primary/5 via-background to-background" />
+      <div className="pointer-events-none fixed inset-0 bg-[radial-gradient(ellipse_at_top,var(--tw-gradient-stops))] from-primary/5 via-background to-background" />
 
       {/* Cursor spotlight effect */}
       <div
@@ -33,7 +33,7 @@ export default function Home() {
         }}
       />
 
-      <div className="relative mx-auto min-h-screen max-w-screen-xl px-6 py-12 md:px-12 md:py-20 lg:px-24 lg:py-0">
+      <div className="relative mx-auto min-h-screen max-w-7xl px-6 py-12 md:px-12 md:py-20 lg:px-24 lg:py-0">
         <div className="lg:flex lg:justify-between lg:gap-4">
           {/* Left Column - Hero/Sidebar */}
           <HeroSection />

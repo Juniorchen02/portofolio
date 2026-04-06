@@ -4,44 +4,54 @@ import { ExternalLink } from "lucide-react";
 
 const projects = [
   {
-    title: "Desk ERP - Enterprise Resource Planning",
+    title: "Desk ERP - Web Ecosystem",
     description:
-      "A comprehensive internal management system integrating HRIS, Inventory, and Sales modules. Features advanced Job Costing for project profitability analysis and a real-time analytical dashboard for business intelligence.",
-    image: "/assets/erp-preview.jpg", 
-    tags: ["React", "Supabase", "Zustand", "PostgreSQL"],
-    liveUrl: "#",
+      "Arsitektur ulang sistem manajemen perusahaan dari desktop ke web. Mengintegrasikan modul Inventory, Sales, dan Job Costing dengan dashboard analitik real-time menggunakan Supabase sebagai tulang punggung database relasional.",
+    image: "/assets/projects/desk_erp.png", 
+    tags: ["React", "Vite", "Supabase", "Zustand", "PostgreSQL"],
+    liveUrl: "https://www.rikoparts.co.id/",
     githubUrl: "#", 
-    category: "Internal Tool",
+    category: "Full-Stack Web",
   },
   {
-    title: "Inventory Forecasting Engine",
+    title: "ERP Desktop Migration (Legacy)",
     description:
-      "Implementation of Holt’s Double Exponential Smoothing algorithm to predict future stock requirements based on historical trends, optimizing working capital and mitigating overstock risks.",
-    image: "/assets/forecasting.jpg",
-    tags: ["Algorithm", "Data Analytics", "PostgreSQL Functions"],
+      "Sistem ERP berbasis Electron yang menjadi pondasi awal manajemen operasional. Proyek ini merupakan titik awal sebelum akhirnya dimigrasikan ke arsitektur web modern untuk aksesibilitas yang lebih luas.",
+    image: "/assets/projects/erp_desktop.png",
+    tags: ["Electron", "JavaScript", "Desktop App", "Legacy System"],
     liveUrl: "#",
     githubUrl: "#",
-    category: "Mathematical Logic",
+    category: "Desktop Development",
+  },
+  {
+    title: "Save Loan - Internal Finance System",
+    description:
+      "Platform simpan pinjam internal karyawan yang dibangun dari nol. Fokus pada keamanan data transaksi, otomatisasi kalkulasi bunga, dan antarmuka pengguna yang bersih untuk memudahkan operasional keuangan.",
+    image: "/assets/projects/saving_loan.png",
+    tags: ["React", "Supabase", "Tailwind CSS", "Financial Logic"],
+    liveUrl: "https://oursaveloan.my.id/",
+    githubUrl: "#",
+    category: "Internal Tool",
   },
   {
     title: "RIKO Mobile Ecosystem",
     description:
-      "A product catalog mobile application designed for field teams and customers. Supports real-time product image synchronization and offline access through seamless Supabase Storage integration.",
-    image: "/assets/mobile-app.jpg",
-    tags: ["Flutter", "Dart", "Supabase", "Mobile Development"],
+      "Aplikasi katalog produk untuk tim lapangan. Mengelola migrasi backend dari Firebase ke Supabase untuk sinkronisasi gambar produk yang lebih cepat dan efisien di perangkat Android.",
+    image: "/assets/projects/riko_mobile.png",
+    tags: ["Flutter", "Dart", "Supabase", "State Management"],
     liveUrl: "https://play.google.com/store/apps/details?id=com.rikoparts.android",
     githubUrl: "#",
     category: "Mobile App",
   },
   {
-    title: "Hardware & AI Automation (R&D)",
+    title: "RIKO Product Gallery Web",
     description:
-      "Business automation modules currently in development, featuring Zebra Printer integration for warehouse labeling and OCR technology for automated invoice digitalization.",
-    image: "/assets/automation.jpg",
-    tags: ["ZPL", "OCR", "Amazon Textract", "Automation"],
-    liveUrl: "#",
+      "Portal galeri produk performa tinggi yang dirancang untuk memberikan akses cepat bagi pelanggan dan sales terhadap ribuan SKU sparepart motor secara real-time.",
+    image: "/assets/projects/riko_web.png",
+    tags: ["React", "Firebase", "Cloud Storage", "UI/UX"],
+    liveUrl: "https://www.rikoparts.co.id/",
     githubUrl: "#",
-    category: "Research & Development",
+    category: "Web Application",
   },
 ];
 
@@ -51,21 +61,25 @@ export function ProjectsSection() {
       <h3 className="text-sm uppercase tracking-widest text-muted-foreground font-medium mb-8 lg:hidden">
         Projects
       </h3>
+      
       <div className="space-y-16">
         {projects.map((project, index) => (
           <div
             key={index}
-            className="group relative grid gap-4 pb-1 transition-all sm:grid-cols-8 sm:gap-8 md:gap-4 lg:hover:opacity-100! lg:group-hover/list:opacity-50"
+            className="group relative grid gap-4 pb-1 transition-all sm:grid-cols-8 sm:gap-8 md:gap-4 lg:hover:!opacity-100 lg:group-hover/list:opacity-50"
           >
+            {/* Preview Image */}
             <div className="sm:col-span-2">
               <div className="relative aspect-video rounded-lg overflow-hidden border border-border bg-card">
                 <img
                   src={project.image || "/placeholder.svg"}
                   alt={project.title}
-                  className="object-cover w-full h-full transition-transform group-hover:scale-105"
+                  className="object-cover w-full h-full transition-transform duration-500 group-hover:scale-105"
                 />
               </div>
             </div>
+
+            {/* Content */}
             <div className="sm:col-span-6">
               <h4 className="font-medium text-foreground leading-snug">
                 <a
@@ -78,19 +92,22 @@ export function ProjectsSection() {
                   <ExternalLink className="w-3 h-3 opacity-0 group-hover/link:opacity-100 transition-opacity" />
                 </a>
               </h4>
+              
               <p className="mt-2 text-sm text-muted-foreground leading-relaxed">
                 {project.description}
               </p>
-              <div className="mt-4 flex items-center gap-4">
+
+              <div className="mt-4">
                 <span className="text-[10px] font-bold px-2 py-1 bg-muted rounded text-muted-foreground uppercase tracking-widest border border-border/50">
                   {project.category}
                 </span>
               </div>
+
               <ul className="mt-4 flex flex-wrap gap-2">
                 {project.tags.map((tag) => (
                   <li
                     key={tag}
-                    className="rounded-full bg-primary/10 px-3 py-1 text-xs font-medium text-primary"
+                    className="rounded-full bg-primary/10 px-3 py-1 text-[11px] font-medium text-primary"
                   >
                     {tag}
                   </li>

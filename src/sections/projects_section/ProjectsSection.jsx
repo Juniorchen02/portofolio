@@ -52,6 +52,71 @@ const projects = [
         githubUrl: "#",
         category: "Web Application",
     },
+{
+        title: "Web Equality - Sistem Pemetaan Produk",
+        description:
+            "Sistem manajemen data internal untuk memetakan kesetaraan (equality) antar SKU produk secara efisien. Mengintegrasikan Algolia untuk pencarian produk instan dan Firebase sebagai solusi manajemen data real-time, memastikan akurasi informasi produk di seluruh divisi.",
+        image: "/assets/projects/web_equality/equal.png",
+        screenshots: [
+            "/assets/projects/web_equality/activity.png",
+            "/assets/projects/web_equality/equal.png",
+            "/assets/projects/web_equality/add_equal.png",
+            "/assets/projects/web_equality/sales.png"
+        ],
+        tags: ["React", "Algolia", "Firebase", "Node.js", "Express"],
+        liveUrl: "#",
+        githubUrl: "https://github.com/rikosdi01/web_equality",
+        category: "Full-Stack Web",
+    },
+    {
+        title: "System Logistic - Web Orders System",
+        description:
+            "Sistem manajemen pesanan logistik terintegrasi untuk operasional harian. Menghubungkan frontend React dengan backend Node.js/Express secara aman melalui Firebase Admin SDK. Mendukung fitur chat antar-divisi, notifikasi push FCM, dan manajemen status pesanan secara real-time.",
+        image: "/assets/projects/web_orders/dashboard.png",
+        screenshots: [
+            "/assets/projects/web_orders/dashboard.png",
+            "/assets/projects/web_orders/dashboard_2.png",
+            "/assets/projects/web_orders/orders.png",
+            "/assets/projects/web_orders/order_process.png"
+        ],
+        tags: ["React", "Node.js", "Firebase", "Express", "Vite"],
+        liveUrl: "#",
+        githubUrl: "https://github.com/rikosdi01/web_orders",
+        category: "Full-Stack Web",
+    },
+    {
+        title: "Vision Intelligence & Image Processing Suite",
+        description:
+            "Kumpulan riset R&D yang mengintegrasikan pemrosesan citra digital dengan antarmuka desktop. Mencakup 4 utilitas utama: Batch AI Background Remover (rembg), Deteksi Objek (TensorFlow MobileNet V2), Manipulasi Morfologi, dan Binary Thresholding menggunakan OpenCV.",
+        image: "/assets/projects/image_processing/convert.png", // Menggunakan UI Converter sebagai thumbnail utama
+        screenshots: [
+            "/assets/projects/image_processing/convert.png",
+            "/assets/projects/image_processing/object_detection.png",
+            "/assets/projects/image_processing/morphology.png",
+            "/assets/projects/image_processing/thresholding.png",
+            "/assets/projects/image_processing/results.png"
+        ],
+        tags: ["Python", "TensorFlow", "OpenCV", "Deep Learning", "Tkinter"],
+        liveUrl: "#",
+        githubUrl: "https://github.com/rikosdi01/image_processing", // Asumsi nama repo berdasarkan nama folder master
+        category: "Artificial Intelligence",
+    },
+    {
+        title: "Cloud Barcode Inventory System",
+        description:
+            "Sistem manajemen inventaris mandiri yang mengintegrasikan Computer Vision dengan database Cloud. Menggunakan engine ZXing untuk deteksi barcode 1D secara akurat dan Google Sheets API sebagai database real-time untuk otomatisasi sinkronisasi stok dan pencegahan duplikasi data.",
+        image: "/assets/projects/barcode_system/barcode_scan.png", 
+        screenshots: [
+            "/assets/projects/barcode_system/generator_barcode.png",
+            "/assets/projects/barcode_system/barcode_scan.png",
+            "/assets/projects/barcode_system/barcode_scanned.png",
+            "/assets/projects/barcode_system/barcode_saved.png"
+        ],
+        tags: ["Python", "OpenCV", "Google Sheets API", "ZXing-CPP", "Tkinter"],
+        liveUrl: "#",
+        githubUrl: "https://github.com/rikosdi01/barcode_scan",
+        category: "Cloud & Automation",
+    },
     {
         title: "Inventory Management",
         description: "Sistem manajemen inventaris Full-Stack dengan integrasi Firebase Realtime Database. Mendukung sinkronisasi data instan untuk operasional gudang, termasuk pelacakan lokasi rak secara presisi dan alur kerja CRUD yang lengkap.",

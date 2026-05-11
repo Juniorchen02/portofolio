@@ -1,61 +1,137 @@
-import { ExternalLink, Github, Globe, Layers, X } from "lucide-react";
+import { AlertTriangle, ExternalLink, Github, Globe, Layers, X } from "lucide-react";
 import { useEffect, useState } from "react";
 
 const projects = [
     {
+        title: "JunStore - Modern E-Commerce SaaS",
+        description:
+            "A high-performance e-commerce platform designed with a Dark Glassmorphism aesthetic. Focused on a fast and elegant shopping experience, it includes persistent shopping cart management, product search, and dynamic category filters.",
+        image: "/assets/projects/junstore/home.png", // Berdasarkan Screenshot 2026-05-10 215213.png
+        screenshots: [
+            "/assets/projects/junstore/home.png",      // Screenshot 2026-05-10 215213.png
+            "/assets/projects/junstore/featured.png",   // Screenshot 2026-05-10 215245.png
+            "/assets/projects/junstore/category.png", // Screenshot 2026-05-10 215316.png
+            "/assets/projects/junstore/cart.png",    // Screenshot 2026-05-10 215301.png
+            "/assets/projects/junstore/products.png",     // Screenshot 2026-05-10 215230.png
+            "/assets/projects/junstore/details.png",
+        ],
+        tags: ["Next.js", "TypeScript", "Zustand", "Tailwind CSS", "UI/UX"],
+        liveUrl: "https://e-commerce-phi-two-17.vercel.app/",
+        githubUrl: "#", // Diambil dari logs deployment Anda
+        category: "Front-End Web Development",
+        features: [
+            "Persistent Cart: Shopping cart management using Zustand with real-time quantity update functionality",
+            "Dynamic Product Detail: Dynamic product pages with support for color and size selection",
+            "Advanced UI/UX: Custom Glassmorphism implementation, skeleton loading for LCP optimization, and fully responsive design",
+            "Modular Architecture: Clean folder structure using Next.js App Router for high scalability",
+        ]
+    },
+    {
+        title: "Company ERP - Multi-Tenant Ecosystem",
+        description:
+            "A cloud-based enterprise ERP system that supports a multi-tenant architecture. It enables centralized management for multiple organizations via the Global Dashboard, as well as independent operations at the Workspace level for modules such as Inventory, Sales, Purchasing, and HR.",
+        image: "/assets/projects/company_erp/main.png",
+        screenshots: [
+            "/assets/projects/company_erp/login.png",
+            "/assets/projects/company_erp/dashboard.png",
+            "/assets/projects/company_erp/inventory.png",
+            "/assets/projects/company_erp/purchasing.png",
+            "/assets/projects/company_erp/add_purchasing.png",
+            "/assets/projects/company_erp/sales.png",
+            "/assets/projects/company_erp/hr.png",
+            "/assets/projects/company_erp/main.png",
+            "/assets/projects/company_erp/organizations.png",
+            "/assets/projects/company_erp/users.png",
+            "/assets/projects/company_erp/analytics.png",
+            "/assets/projects/company_erp/settings.png",
+            "/assets/projects/company_erp/profile.png",
+        ],
+        tags: ["React", "TypeScript", "Tailwind CSS", "Supabase"],
+        liveUrl: "https://company-erp-chi.vercel.app/",
+        githubUrl: "#",
+        category: "Full-Stack Engineering",
+        features: [
+            "Multi-Role Access: Super Admin (Global) & Admin (Workspace)",
+            "Real-time Analytics: Aggregation of revenue and performance data across organizations",
+            "Automated Workflow: Sales & Purchase Order management with automatic stock validation",
+            "HR System: Tracking of employee data, departments, and active status",
+            "Theme Engine: Support for Dark/Light mode with user preference settings"
+        ]
+    },
+    {
         title: "Desk ERP - Web Ecosystem",
         description:
-            "Arsitektur ulang sistem manajemen perusahaan dari desktop ke web. Mengintegrasikan modul Inventory, Sales, dan Job Costing dengan dashboard analitik real-time menggunakan Supabase sebagai tulang punggung database relasional.",
+            "Redesign the company's management system from desktop to web. Integrate the Inventory, Sales, and Job Costing modules with a real-time analytics dashboard using Supabase as the relational database backbone.",
         image: "/assets/projects/desk_erp.png",
-        tags: ["React", "Vite", "Supabase", "Zustand", "PostgreSQL"],
-        liveUrl: "https://www.rikoparts.co.id/",
+        tags: ["React", "Vite", "JavaScript", "Supabase", "Zustand", "PostgreSQL"],
+        liveUrl: "#",
         githubUrl: "#",
-        category: "Full-Stack Web",
+        category: "Full-Stack Engineering",
+        reason: "Sensitive enterprise data - needs rebuild with dummy dataset for public demo."
     },
     {
         title: "ERP Desktop Migration (Legacy)",
         description:
-            "Sistem ERP berbasis Electron yang menjadi pondasi awal manajemen operasional. Proyek ini merupakan titik awal sebelum akhirnya dimigrasikan ke arsitektur web modern untuk aksesibilitas yang lebih luas.",
-        image: "/assets/projects/erp_desktop.png",
-        tags: ["Electron", "JavaScript", "Desktop App", "Legacy System"],
+            "Legacy ERP system migration project. Redesign the system to use modern web architecture for improved accessibility and functionality.",
+        image: "/assets/projects/desk_erp.png",
+        tags: ["Electron", "JavaScript", "CSS", "Desktop App", "Supabase", "Zustand"],
         liveUrl: "#",
         githubUrl: "#",
-        category: "Desktop Development",
+        category: "Full-Stack Engineering",
+        reason: "Sensitive enterprise data - needs rebuild with dummy dataset for public demo."
     },
     {
         title: "Save Loan - Internal Finance System",
         description:
-            "Platform simpan pinjam internal karyawan yang dibangun dari nol. Fokus pada keamanan data transaksi, otomatisasi kalkulasi bunga, dan antarmuka pengguna yang bersih untuk memudahkan operasional keuangan.",
+            "An employee-only lending and savings platform built from the ground up. It focuses on transaction data security, automated interest calculations, and a clean user interface to streamline financial operations.",
         image: "/assets/projects/saving_loan.png",
-        tags: ["React", "Supabase", "Tailwind CSS", "Financial Logic"],
-        liveUrl: "https://oursaveloan.my.id/",
+        tags: ["React", "JavaScript", "CSS", "Supabase", "Financial Logic"],
+        liveUrl: "#",
         githubUrl: "#",
-        category: "Internal Tool",
+        category: "Full-Stack Engineering",
+        reason: "Confidential employee financial data - requires sanitized version."
     },
     {
         title: "RIKO Mobile Ecosystem",
         description:
-            "Aplikasi katalog produk untuk tim lapangan. Mengelola migrasi backend dari Firebase ke Supabase untuk sinkronisasi gambar produk yang lebih cepat dan efisien di perangkat Android.",
-        image: "/assets/projects/riko_mobile.png",
-        tags: ["Flutter", "Dart", "Supabase", "State Management"],
+            "A product catalog app for field teams. Managing the backend migration from Firebase to Supabase for faster and more efficient product image synchronization on Android devices.",
+        image: "/assets/projects/mobile_product_catalog/home.jpg",
+        tags: ["Flutter", "Dart", "Supabase", "Get State Management"],
         liveUrl: "https://play.google.com/store/apps/details?id=com.rikoparts.android",
         githubUrl: "#",
-        category: "Mobile App",
+        category: "Full-Stack Engineering",
+        screenshots: [
+            "/assets/projects/mobile_product_catalog/home.jpg",
+            "/assets/projects/mobile_product_catalog/products.jpg",
+            "/assets/projects/mobile_product_catalog/category.jpg",
+            "/assets/projects/mobile_product_catalog/details.jpg",
+            "/assets/projects/mobile_product_catalog/last_search.jpg",
+            "/assets/projects/mobile_product_catalog/search.jpg",
+        ],
     },
     {
         title: "RIKO Product Gallery Web",
         description:
-            "Portal galeri produk performa tinggi yang dirancang untuk memberikan akses cepat bagi pelanggan dan sales terhadap ribuan SKU sparepart motor secara real-time.",
-        image: "/assets/projects/riko_web.png",
-        tags: ["React", "Firebase", "Cloud Storage", "UI/UX"],
+            "A high-performance product gallery portal designed to provide customers and sales representatives with quick, real-time access to thousands of motorcycle parts SKUs.",
+        image: "/assets/projects/product_gallery_web/home.png",
+        tags: ["React", "JavaScript", "CSS", "Supabase", "Cloud Storage"],
         liveUrl: "https://www.rikoparts.co.id/",
         githubUrl: "#",
-        category: "Web Application",
+        category: "Full-Stack Engineering",
+        screenshots: [
+            "/assets/projects/product_gallery_web/home.png",
+            "/assets/projects/product_gallery_web/populer.png",
+            "/assets/projects/product_gallery_web/other_products.png",
+            "/assets/projects/product_gallery_web/products.png",
+            "/assets/projects/product_gallery_web/searching.png",
+            "/assets/projects/product_gallery_web/details.png",
+            "/assets/projects/product_gallery_web/images.png",
+        ],
     },
-{
-        title: "Web Equality - Sistem Pemetaan Produk",
+    {
+        title: "Web Equality - Product Mapping System",
         description:
-            "Sistem manajemen data internal untuk memetakan kesetaraan (equality) antar SKU produk secara efisien. Mengintegrasikan Algolia untuk pencarian produk instan dan Firebase sebagai solusi manajemen data real-time, memastikan akurasi informasi produk di seluruh divisi.",
+            "A product mapping system for efficient equality mapping between product SKUs. Integrated with Algolia for instant product search and Firebase for real-time data management.",
         image: "/assets/projects/web_equality/equal.png",
         screenshots: [
             "/assets/projects/web_equality/activity.png",
@@ -71,7 +147,7 @@ const projects = [
     {
         title: "System Logistic - Web Orders System",
         description:
-            "Sistem manajemen pesanan logistik terintegrasi untuk operasional harian. Menghubungkan frontend React dengan backend Node.js/Express secara aman melalui Firebase Admin SDK. Mendukung fitur chat antar-divisi, notifikasi push FCM, dan manajemen status pesanan secara real-time.",
+            "A fully integrated web orders management system for daily operations. Integrated with frontend React and backend Node.js/Express.",
         image: "/assets/projects/web_orders/dashboard.png",
         screenshots: [
             "/assets/projects/web_orders/dashboard.png",
@@ -87,8 +163,8 @@ const projects = [
     {
         title: "Vision Intelligence & Image Processing Suite",
         description:
-            "Kumpulan riset R&D yang mengintegrasikan pemrosesan citra digital dengan antarmuka desktop. Mencakup 4 utilitas utama: Batch AI Background Remover (rembg), Deteksi Objek (TensorFlow MobileNet V2), Manipulasi Morfologi, dan Binary Thresholding menggunakan OpenCV.",
-        image: "/assets/projects/image_processing/convert.png", // Menggunakan UI Converter sebagai thumbnail utama
+            "A collection of research and development tools for image processing and computer vision.",
+        image: "/assets/projects/image_processing/convert.png", // Main UI thumbnail
         screenshots: [
             "/assets/projects/image_processing/convert.png",
             "/assets/projects/image_processing/object_detection.png",
@@ -104,8 +180,8 @@ const projects = [
     {
         title: "Cloud Barcode Inventory System",
         description:
-            "Sistem manajemen inventaris mandiri yang mengintegrasikan Computer Vision dengan database Cloud. Menggunakan engine ZXing untuk deteksi barcode 1D secara akurat dan Google Sheets API sebagai database real-time untuk otomatisasi sinkronisasi stok dan pencegahan duplikasi data.",
-        image: "/assets/projects/barcode_system/barcode_scan.png", 
+            "A cloud-based inventory management system with barcode scanning and synchronization features.",
+        image: "/assets/projects/barcode_system/barcode_scan.png",
         screenshots: [
             "/assets/projects/barcode_system/generator_barcode.png",
             "/assets/projects/barcode_system/barcode_scan.png",
@@ -119,7 +195,7 @@ const projects = [
     },
     {
         title: "Inventory Management",
-        description: "Sistem manajemen inventaris Full-Stack dengan integrasi Firebase Realtime Database. Mendukung sinkronisasi data instan untuk operasional gudang, termasuk pelacakan lokasi rak secara presisi dan alur kerja CRUD yang lengkap.",
+        description: "A full-stack inventory management system with Firebase Realtime Database integration. It supports instant data synchronization for warehouse operations, including precise shelf location tracking and a complete CRUD workflow.",
         image: "/assets/projects/inventory_management/main_menu.png", // Gunakan image_ce3e9e.png
         screenshots: [
             "/assets/projects/inventory_management/main_menu.png",    // image_ce3e9e.png
@@ -134,7 +210,7 @@ const projects = [
     },
     {
         title: "Inventory Management Concept",
-        description: "Riset awal antarmuka manajemen stok barang untuk operasional gudang. Fokus pada desain formulir input yang bersih dan tabel monitoring stok yang responsif.",
+        description: "Preliminary research on an inventory management interface for warehouse operations. Focus on designing clean input forms and responsive inventory monitoring tables.",
         image: "/assets/projects/inventory_management_concept/list_products.png", // Gunakan salah satu gambar yang Anda kirim
         screenshots: [
             "/assets/projects/inventory_management_concept/add_products.png",
@@ -147,7 +223,7 @@ const projects = [
     },
     {
         title: "RikoParts Early Mobile Catalog",
-        description: "Digitalisasi katalog suku cadang fisik menjadi sistem mobile. Menangani ribuan SKU dengan navigasi drawer dan modal interaktif menggunakan Flutter.",
+        description: "Digitizing a physical parts catalog into a mobile system. Managing thousands of SKUs with drawer navigation and interactive modals using Flutter.",
         image: "/assets/projects/rikoparts_early_mobile_catalog/products.png", // Image utama/thumbnail
         screenshots: [
             "/assets/projects/rikoparts_early_mobile_catalog/products.png",
@@ -219,6 +295,14 @@ export function ProjectsSection() {
                                 {project.description}
                             </p>
 
+                            {/* Tampilkan reason singkat di bawah deskripsi */}
+                            {project.reason && (
+                                <p className="mt-2 text-xs text-yellow-600 dark:text-yellow-400 flex items-center gap-1">
+                                    <AlertTriangle className="w-3 h-3" />
+                                    {project.reason}
+                                </p>
+                            )}
+
                             <div className="mt-4">
                                 <span className="text-[10px] font-bold px-2 py-1 bg-muted rounded text-muted-foreground uppercase tracking-widest border border-border/50">
                                     {project.category}
@@ -257,7 +341,7 @@ export function ProjectsSection() {
                     onClick={() => setSelectedProject(null)}
                 >
                     <div
-                        className="relative w-full max-w-2xl max-h-[90vh] overflow-y-auto bg-card border border-border rounded-xl shadow-2xl"
+                        className="custom-scrollbar relative w-full max-w-2xl max-h-[90vh] overflow-y-auto bg-card border border-border rounded-xl shadow-2xl"
                         onClick={(e) => e.stopPropagation()}
                     >
                         {/* Close Button */}

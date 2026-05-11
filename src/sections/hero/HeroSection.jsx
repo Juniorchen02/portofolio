@@ -3,9 +3,10 @@
 import { Github, Linkedin, Mail } from "lucide-react";
 
 const socialLinks = [
-  { icon: Github, href: "https://github.com/username", label: "GitHub" },
-  { icon: Linkedin, href: "https://linkedin.com/in/username", label: "LinkedIn" },
-  { icon: Mail, href: "mailto:your-email@example.com", label: "Email" },
+  { icon: Github, href: "https://github.com/Juniorchen02", label: "GitHub" },
+  { icon: Github, href: "https://github.com/rikosdi01", label: "GitHub" },
+  { icon: Linkedin, href: "www.linkedin.com/in/junior-chandra-tannoto-349256302", label: "LinkedIn" },
+  { icon: Mail, href: "mailto:chen.junior20@gmail.com", label: "Email" },
 ];
 
 const navItems = [

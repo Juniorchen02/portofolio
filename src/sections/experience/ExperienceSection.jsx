@@ -1,7 +1,25 @@
-import { ChevronUp, ExternalLink } from "lucide-react";
+import { AlertTriangle, ChevronUp, ExternalLink } from "lucide-react";
 import { useState } from "react";
 
 const experiences = [
+  {
+    period: "2026",
+    title: "Full Stack Developer",
+    company: "Personal",
+    companyUrl: "https://e-commerce-phi-two-17.vercel.app/",
+    description:
+      "Built a modern e-commerce SaaS platform with a dark glassmorphism aesthetic. Implemented persistent shopping cart with Zustand, dynamic product detail pages with variant selection (color/size), and advanced UI/UX including custom glassmorphism components, skeleton loading for LCP optimization, and fully responsive design. Architected with Next.js App Router for scalable modular codebase.",
+    skills: ["Next.js 15", "TypeScript", "Zustand", "Tailwind CSS", "Lucide Icons"],
+  },
+  {
+    period: "2026",
+    title: "Full Stack Developer (Solo Architect)",
+    company: "Personal",
+    companyUrl: "https://company-erp-chi.vercel.app/",
+    description:
+      "Architected and built a cloud-based multi-tenant ERP system from scratch. Features include role-based access (Super Admin & Workspace Admin), a global dashboard for cross-organization analytics, and independent workspace modules for Inventory, Sales, Purchasing, and HR. Implemented real-time revenue aggregation, automated stock validation on order creation, and a theme engine with dark/light mode user preferences.",
+    skills: ["React", "TypeScript", "Tailwind CSS", "Supabase", "React Router", "Multi-Tenant Architecture"],
+  },
   {
     period: "2025 — PRESENT",
     title: "Full Stack Developer (Lead Engineer)",
@@ -10,29 +28,32 @@ const experiences = [
     description:
       "Held full responsibility for architecting and developing 'Desk ERP' from the ground up. Currently focused on building Job Costing modules and spearheading R&D for hardware integration (Zebra Printers & OCR) to automate inventory workflows and digitalize invoices, significantly boosting operational efficiency.",
     skills: ["React (Vite)", "Supabase", "Zustand", "R&D", "Business Automation"],
+    reason: "Sensitive enterprise data - needs rebuild with dummy dataset for public demo."
   },
   {
     period: "2025",
     title: "Full Stack Developer",
-    company: "RIKO Parts (ERP Desktop-to-Web Migration)",
+    company: "RIKO Parts",
     companyUrl: "",
     description:
       "Led the strategic transition of the ERP infrastructure from an Electron-based desktop application to a modern Web platform, enhancing system accessibility and cross-device performance.",
     skills: ["React (Vite)", "Electron", "Supabase", "PostgreSQL"],
+    reason: "Sensitive enterprise data - needs rebuild with dummy dataset for public demo."
   },
   {
     period: "2025",
     title: "Full Stack Developer",
-    company: "RIKO Parts (Employee Loan System)",
+    company: "RIKO Parts",
     companyUrl: "https://oursaveloan.my.id/",
     description:
       "Built an internal Employee Savings and Loan platform from scratch, providing a secure and scalable digital solution for the company's internal financial management.",
     skills: ["React (Vite)", "Supabase", "Clean UI", "Git"],
+    reason: "Confidential employee financial data - requires sanitized version."
   },
   {
     period: "2024 — 2025",
     title: "Mobile App Developer",
-    company: "RIKO Parts (Mobile Ecosystem)",
+    company: "RIKO Parts",
     companyUrl: "https://play.google.com/store/apps/details?id=com.rikoparts.android",
     description:
       "Developed a mobile product catalog integrated with a real-time database. Executed a backend migration from Firebase to Supabase to achieve more efficient image synchronization and optimized cloud storage management.",
@@ -41,16 +62,52 @@ const experiences = [
   {
     period: "2024",
     title: "Full Stack Developer",
-    company: "RIKO Parts (Product Gallery Web)",
+    company: "RIKO Parts",
     companyUrl: "https://www.rikoparts.co.id/",
     description:
       "Developed a high-performance product gallery web portal to empower field teams and customers with real-time access to product data.",
     skills: ["React", "Firebase", "CSS", "Cloud Storage"],
   },
   {
+    period: "2024",
+    title: "Full Stack Developer",
+    company: "Personal",
+    companyUrl: "https://github.com/rikosdi01/web_orders",
+    description:
+      "Developed a fully integrated web orders management system for daily operations. Combined a React frontend with a Node.js/Express backend on Firebase, enabling order tracking, processing, and dashboard analytics.",
+    skills: ["React", "Node.js", "Firebase", "Express", "Vite"],
+  },
+  {
+    period: "2024",
+    title: "Full Stack Developer",
+    company: "Personal",
+    companyUrl: "https://github.com/rikosdi01/web_equality",
+    description:
+      "Built a product mapping system for efficient SKU equality matching, integrating Algolia for instant search and Firebase for real‑time data management. The system streamlines cross‑referencing of equivalent products across catalogs.",
+    skills: ["React", "Algolia", "Firebase", "Node.js", "Express"],
+  },
+  {
+    period: "2023",
+    title: "Python Developer (R&D)",
+    company: "Personal",
+    companyUrl: "https://github.com/rikosdi01/image_processing",
+    description:
+      "Developed a suite of research and development tools for image processing and computer vision using Python. Implemented object detection, morphological operations, and thresholding techniques with OpenCV and TensorFlow. Built a desktop GUI with Tkinter to interactively test and visualize algorithms.",
+    skills: ["Python", "TensorFlow", "OpenCV", "Deep Learning", "Tkinter"],
+  },
+  {
+    period: "2023",
+    title: "Python Developer (Automation)",
+    company: "Personal",
+    companyUrl: "https://github.com/rikosdi01/barcode_scan",
+    description:
+      "Developed a cloud-based inventory management system with real-time barcode scanning and synchronization. Leveraged OpenCV and ZXing-CPP for barcode decoding, integrated with Google Sheets API for live data storage, and built a desktop GUI with Tkinter to streamline warehouse scanning workflows.",
+    skills: ["Python", "OpenCV", "Google Sheets API", "ZXing-CPP", "Tkinter"],
+  },
+  {
     period: "2023",
     title: "Full Stack Developer (Project-Based)",
-    company: "Inventory Management System",
+    company: "RIKO Parts",
     companyUrl: "https://github.com/rikosdi01/inventory_management",
     description:
       "Developed a full-stack inventory management system featuring Firebase Realtime Database integration. Implemented instant data synchronization for warehouse operations, including precise shelf location tracking and comprehensive CRUD workflows.",
@@ -59,7 +116,7 @@ const experiences = [
   {
     period: "2023",
     title: "Frontend Developer (R&D)",
-    company: "Inventory Concept Exploration",
+    company: "RIKO Parts",
     companyUrl: "https://github.com/rikosdi01/inventory_management_concept",
     description:
       "Conducted early research and development for warehouse stock management interfaces. Focused on crafting clean input form architectures and responsive stock monitoring tables as a foundation for future enterprise solutions.",
@@ -68,7 +125,7 @@ const experiences = [
   {
     period: "2023",
     title: "RikoParts Early Mobile Catalog",
-    company: "Self-Employed (Early R&D)",
+    company: "RIKO Parts",
     companyUrl: "https://github.com/rikosdi01/mobile_product_catalog",
     description: "Conducted initial Research & Development for mobile solutions. Built foundational UI workflows for inventory tracking and journaling apps using Flutter, focusing on cross-platform performance and responsive layout design.",
     skills: ["Flutter", "Dart", "UI/UX Architecture", "R&D"],
@@ -77,7 +134,6 @@ const experiences = [
 
 export function ExperienceSection() {
   const [isExpanded, setIsExpanded] = useState(false);
-
   const visibleExperiences = isExpanded ? experiences : experiences.slice(0, 5);
 
   return (
@@ -96,19 +152,37 @@ export function ExperienceSection() {
             </header>
             <div className="sm:col-span-6">
               <h4 className="font-medium text-foreground leading-snug">
-                <a
-                  href={exp.companyUrl}
-                  className="group/link inline-flex items-center gap-1 hover:text-primary transition-colors"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  {exp.title} · {exp.company}
-                  <ExternalLink className="w-3 h-3 opacity-0 group-hover/link:opacity-100 transition-opacity" />
-                </a>
+                {/* Jika ada reason, tidak gunakan link */}
+                {exp.reason ? (
+                  <span className="inline-flex items-center gap-1">
+                    {exp.title} · {exp.company}
+                  </span>
+                ) : exp.companyUrl ? (
+                  <a
+                    href={exp.companyUrl}
+                    className="group/link inline-flex items-center gap-1 hover:text-primary transition-colors"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    {exp.title} · {exp.company}
+                    <ExternalLink className="w-3 h-3 opacity-0 group-hover/link:opacity-100 transition-opacity" />
+                  </a>
+                ) : (
+                  <span className="inline-flex items-center gap-1">
+                    {exp.title} · {exp.company}
+                  </span>
+                )}
               </h4>
               <p className="mt-2 text-sm text-muted-foreground leading-relaxed">
                 {exp.description}
               </p>
+              {/* Reason alert */}
+              {exp.reason && (
+                <p className="mt-2 text-xs text-yellow-600 dark:text-yellow-400 flex items-start gap-1">
+                  <AlertTriangle className="w-3 h-3 mt-0.5 shrink-0" />
+                  <span>{exp.reason}</span>
+                </p>
+              )}
               <ul className="mt-4 flex flex-wrap gap-2">
                 {exp.skills.map((skill) => (
                   <li
@@ -123,7 +197,7 @@ export function ExperienceSection() {
           </div>
         ))}
       </div>
-      
+
       <div className="mt-12">
         <button
           onClick={() => setIsExpanded(!isExpanded)}

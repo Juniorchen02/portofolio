@@ -16,7 +16,7 @@ export function ContactSection() {
           My inbox is always open!
         </p>
         <a
-          href="mailto:junior@example.com"
+          href="mailto:chen.junior20@gmail.com"
           className="inline-flex mt-8 px-6 py-3 rounded-lg bg-primary text-primary-foreground font-medium hover:opacity-90 transition-opacity"
         >
           Get In Touch

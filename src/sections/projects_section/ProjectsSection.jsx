@@ -5,7 +5,7 @@ const projects = [
     {
     title: "NexaERP - Motorcycle Spare Parts ERP",
     description:
-        "A modern ERP system built for Indonesian motorcycle spare parts businesses. Features a fully restructured product-variation architecture where every catalog item is treated as a parent product with one or more transactable SKUs, complete with automated price cascading, OEM number integrity checks, and soft-delete history preservation.",
+        "A modern ERP system built for Indonesian motorcycle spare parts businesses. Features a fully restructured product variation architecture where every catalog item is treated as a parent product with one or more transactable SKUs, complete with automated price cascading, OEM number integrity checks, and soft-delete history preservation.",
     image: "/assets/projects/nexaerp/dashboard_workspace.png",
     screenshots: [
         "/assets/projects/nexaerp/login.png",

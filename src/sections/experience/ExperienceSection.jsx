@@ -4,6 +4,15 @@ import { useState } from "react";
 const experiences = [
   {
     period: "2026",
+    title: "Full Stack Developer (Solo Architect)",
+    company: "Personal",
+    companyUrl: "https://nexa-erp-omega.vercel.app/",
+    description:
+      "Architected and built NexaERP, an ERP system tailored for Indonesian motorcycle spare parts businesses. Redesigned the product catalog around a parent-product/variation architecture where every item guarantees at least one transactable SKU, with database-level price cascading, OEM number integrity checks against active and retired conflicts, and cascading status/visibility rules between parent products and their variations. Built with a strict repository-service pattern and RPC-driven writes for full data integrity.",
+    skills: ["Next.js", "TypeScript", "Supabase", "Zustand", "Shadcn UI", "PostgreSQL"],
+  },
+  {
+    period: "2026",
     title: "Full Stack Developer",
     company: "Personal",
     companyUrl: "https://e-commerce-phi-two-17.vercel.app/",

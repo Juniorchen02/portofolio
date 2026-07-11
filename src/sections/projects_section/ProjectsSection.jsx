@@ -3,6 +3,33 @@ import { useEffect, useState } from "react";
 
 const projects = [
     {
+    title: "NexaERP - Motorcycle Spare Parts ERP",
+    description:
+        "A modern ERP system built for Indonesian motorcycle spare parts businesses. Features a fully restructured product-variation architecture where every catalog item is treated as a parent product with one or more transactable SKUs, complete with automated price cascading, OEM number integrity checks, and soft-delete history preservation.",
+    image: "/assets/projects/nexaerp/dashboard_workspace.png",
+    screenshots: [
+        "/assets/projects/nexaerp/login.png",
+        "/assets/projects/nexaerp/dashboard_global.png",
+        "/assets/projects/nexaerp/products.png",
+        "/assets/projects/nexaerp/add_products.png",
+        "/assets/projects/nexaerp/dashboard_workspace.png",
+        "/assets/projects/nexaerp/add_adj.png",
+        "/assets/projects/nexaerp/add_transfer.png",
+    ],
+    tags: ["Next.js", "TypeScript", "Supabase", "Zustand", "Shadcn UI", "PostgreSQL"],
+    liveUrl: "https://nexa-erp-omega.vercel.app/",
+    githubUrl: "#",
+    category: "Full-Stack Engineering",
+    features: [
+        "Product Variations: Parent/SKU architecture where every product guarantees at least one transactable variation row, enforced at the database level",
+        "Automated Price Sync: Variation prices derive automatically from base selling price + add-on via Postgres triggers, cascading instantly when the base price changes",
+        "OEM Number Integrity: Server-validated SKU codes with active/retired conflict detection — retired codes are permanently reserved to protect transaction history",
+        "Status Cascade Rules: Parent-level status and web-visibility changes cascade to all child variations, with independent re-activation control per SKU",
+        "Grouped Catalog Views: Expandable table, list, and grid layouts sharing a single variation-row component for consistent UX across the app",
+        "Size Variation Templates: Reusable size/pricing templates that apply to any product in seconds, with delta-based price conversion",
+    ]
+},
+    {
         title: "JunStore - Modern E-Commerce SaaS",
         description:
             "A high-performance e-commerce platform designed with a Dark Glassmorphism aesthetic. Focused on a fast and elegant shopping experience, it includes persistent shopping cart management, product search, and dynamic category filters.",
